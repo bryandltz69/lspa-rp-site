@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>L.S.P.A. — Los Santos Public Safety Agency</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f3f4f6;
+    color: #1f2937;
+    margin: 0;
+    padding: 0;
+  }
+  header {
+    background: white;
+    box-shadow: 0 1px 4px rgb(0 0 0 / 0.1);
+  }
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+  }
+  header .nav-links a {
+    margin-left: 1rem;
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: 600;
+  }
+  header .nav-links a:hover {
+    text-decoration: underline;
+  }
+  h1, h2, h3, h4 {
+    margin-top: 0;
+  }
+  main section {
+    background: white;
+    margin: 1.5rem 0;
+    border-radius: 12px;
+    padding: 1.5rem 2rem;
+    box-shadow: 0 1px 8px rgb(0 0 0 / 0.1);
+  }
+  ul {
+    padding-left: 1.25rem;
+  }
+  ul li {
+    margin-bottom: 0.5rem;
+  }
+  .flex-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+  .flex-1 {
+    flex: 1 1 60%;
+  }
+  .flex-0-3 {
+    flex: 1 1 35%;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 1rem;
+  }
+  dl dt {
+    font-weight: 600;
+    margin-top: 0.75rem;
+  }
+  dl dd {
+    margin: 0.25rem 0 0 1rem;
+  }
+  .italic {
+    font-style: italic;
+    color: #4b5563;
+  }
+  form input[type="text"],
+  form textarea {
+    width: 100%;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.9rem;
+    margin-top: 0.25rem;
+  }
+  form textarea {
+    resize: vertical;
+  }
+  button {
+    background-color: #059669;
+    border: none;
+    color: white;
+    padding: 0.5rem 1.25rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 1rem;
+  }
+  button:hover {
+    background-color: #047857;
+  }
+  footer {
+    text-align: center;
+    font-size: 0.75rem;
+    color: #6b7280;
+    padding: 1rem;
+    border-top: 1px solid #e5e7eb;
+  }
+  @media (max-width: 720px) {
+    .flex-row {
+      flex-direction: column;
+    }
+    .flex-1, .flex-0-3 {
+      flex-basis: 100%;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container" style="display:flex; justify-content:space-between; align-items:center;">
+    <h1>L.S.P.A. — Los Santos Public Safety Agency</h1>
+    <nav class="nav-links">
+      <a href="#home">Accueil</a>
+      <a href="#about">À propos</a>
+      <a href="#units">Unités</a>
+      <a href="#server">Serveur & Discord</a>
+      <a href="#apply">Candidature</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <section id="home">
+    <div class="flex-row" style="align-items:center;">
+      <div class="flex-1">
+        <h2>Bienvenue à la L.S.P.A.</h2>
+        <p>Moi, <strong>Balifix</strong>, patron de l'agence — ici on fait du RP sérieux. Si tu veux progresser, te former et monter dans les grades (LSPD / SWAT), tu es au bon endroit.</p>
+        <ul>
+          <li>RP direct et pragmatique — on va droit au but.</li>
+          <li>Respect des procédures, mais créativité encouragée en RP.</li>
+          <li>Serveur actif — Sunset V est un de nos terrains de jeu principaux.</li>
+        </ul>
+      </div>
+      <div class="flex-0-3">
+        <h3>Informations rapides</h3>
+        <dl>
+          <dt>Nom du patron</dt>
+          <dd>Balifix (alias Bryan)</dd>
+
+          <dt>Intérêts</dt>
+          <dd>Voitures, jeux vidéo, management de serveur RP.</dd>
+
+          <dt>Objectifs RP</dt>
+          <dd>Monter rapidement en grade LSPD — viser Capitaine ; co-commanding SWAT.</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h3>À propos de la L.S.P.A. (RP)</h3>
+    <p>La L.S.P.A. est une structure RP pensée pour offrir une expérience réaliste et organisée. Je suis <strong>Balifix</strong>, je gère le côté opérationnel et communautaire — je m'assure que tout tourne rond sur le serveur, notamment sur <em>Sunset V</em> où je suis actif depuis presque un an.</p>
+    <h4>Valeurs</h4>
+    <ul>
+      <li>Clarté et pragmatisme</li>
+      <li>Progression rapide et méritée</li>
+      <li>Respect du RP et gestion stricte en coulisses</li>
+    </ul>
+  </section>
+
+  <section id="units">
+    <h3>Unités & Rôles</h3>
+    <div class="flex-row" style="gap:1rem; margin-top:1rem;">
+      <div style="flex:1; border:1px solid #e5e7eb; border-radius:8px; padding:1rem;">
+        <h4>S.W.A.T.</h4>
+        <p>Unités : Kappa, Lambda, Epsilon — actuellement ces unités n'ont pas de rôles spécifiques, mais elles sont disponibles pour toute mission tactique.</p>
+        <p>Objectif personnel : former des leaders rapides (FTO -> Agents LSPA).</p>
+      </div>
+      <div style="flex:1; border:1px solid #e5e7eb; border-radius:8px; padding:1rem;">
+        <h4>K9 & Autres</h4>
+        <p>Unités K9 : incluses dans l'organisation. Travail en coordination avec patrouilles et SWAT pour opérations spécifiques.</p>
+      </div>
+    </div>
+    <p class="italic" style="margin-top:1rem;">Note : le rôle 'FTO' est remplacé par 'Agents LSPA' sur le Discord et les documents internes.</p>
+  </section>
+
+  <section id="server">
+    <h3>Serveur & Discord</h3>
+    <p>Nous avons créé un serveur Discord dédié au LSPA. Objectifs :</p>
+    <ul>
+      <li>Accueillir +100 personnes</li>
+      <li>Intégrer un bot avancé pour la gestion des tickets</li>
+      <li>Organisation claire des rôles et candidatures</li>
+    </ul>
+    <p>Remarques administratives : enlever la mention "Pseudo FiveM" des formulaires de candidature (préférence exprimée).</p>
+  </section>
+
+  <section id="apply">
+    <h3>Candidature — Rejoindre la L.S.P.A.</h3>
+    <p>Rédige ta candidature en RP. Nous privilégions la clarté, la sincérité et l'engagement au RP.</p>
+    <form onsubmit="event.preventDefault()" style="margin-top:1rem;">
+      <label for="nom" style="font-size:0.9rem; font-weight:600;">Nom RP</label><br />
+      <input id="nom" type="text" placeholder="Ex : John Doe" /><br /><br />
+
+      <label for="age" style="font-size:0.9rem; font-weight:600;">Âge (RP)</label><br />
+      <input id="age" type="text" placeholder="Ex : 28" /><br /><br />
+
+      <label for="motivations" style="font-size:0.9rem; font-weight:600;">Motivations / Objectifs RP</label><br />
+      <textarea id="motivations" rows="4" placeholder="Explique pourquoi tu veux rejoindre la L.S.P.A. et quels sont tes objectifs RP."></textarea><br /><br />
+
+      <label for="experience" style="font-size:0.9rem; font-weight:600;">Expérience (server, grades, unités)</label><br />
+      <input id="experience" type="text" placeholder="Ex : Membre Sunset V, expérience SWAT" /><br /><br />
+
+      <button type="submit">Soumettre la candidature (Simulé)</button>
+    </form>
+    <p class="italic" style="margin-top:0.5rem;">Note : ceci est un formulaire RP — l'envoi réel se fait via Discord/Staff.</p>
+  </section>
+
+  <section id="notes">
+    <h3>Notes personnelles (récapitulatif des infos fournies)</h3>
+    <p>Ci-dessous : un récapitulatif RP des informations que tu as partagé ces 12 derniers mois — utile pour construire ta réputation et ton background en jeu.</p>
+    <ul>
+      <li>Alias : <strong>Balifix</strong> (souhaité comme nom d'usage).</li>
+      <li>Activité serveur : actif sur Sunset V depuis ~1 an ; grande implication dans la gestion du serveur.</li>
+      <li>Affinités : voitures, jeux vidéo, management, progression rapide en RP (objectif : capitaine LSPD, co-commanding SWAT).</li>
+      <li>Préférences RP : messages directs et pragmatiques ; rédaction dans tes propres mots.</li>
+      <li>Gestion Discord : vouloir &gt;100 membres et un bot avancé pour tickets ; remplacer 'FTO' par 'Agents LSPA'.</li>
+      <li>Documents : souhaite un document innovant et hors du commun pour marquer la progression SWAT/LSPD.</li>
+      <li>Demande RP particulière : a produit un diss track (style sombre/street) — indique une créativité musicale.</li>
+      <li>Autres : ami proche nommé Dawson ; connaissance de personnes comme JP dans ton cercle.</li>
+    </ul>
+    <p class="italic" style="margin-top:0.5rem;">Si tu veux que j'ajoute, retire ou reformule des passages, dis-le et je mettrai à jour le site RP.</p>
+  </section>
+
+  <section id="contact">
+    <h3>Contact & Administration</h3>
+    <p>Pour gestion, candidatures réelles et problèmes administratifs — contactez le staff via Discord. (Ce site est une interface RP / présentation.)</p>
+    <div style="display:flex; flex-wrap:wrap; gap:1rem; margin-top:1rem;">
+      <div style="flex:1; min-width: 250px; border:1px solid #e5e7eb; border-radius:8px; padding:1rem;">
+        <h4>Administration</h4>
+        <p>Patron : Balifix — responsable de l'organisation et du maintien des standards RP.</p>
+      </div>
+      <div style="flex:1; min-width: 250px; border:1px solid #e5e7eb; border-radius:8px; padding:1rem;">
+        <h4>Liens utiles</h4>
+        <ol style="padding-left:1rem;">
+          <li>Discord L.S.P.A. (invite interne)</li>
+          <li>Formulaire de candidature (via Discord)</li>
+          <li>Règles & FAQ</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  © L.S.P.A. — Présentation RP par Balifix. Contenu créé pour usage RP et serveur Sunset V.
+</footer>
+
+</body>
+</html>
